@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'Non-Compete Laws by State — Reference | noncompetecheck.com';
+const description = 'State-by-state reference for non-compete enforceability. Quick lookup table of friendly, neutral, and unfriendly states with key statutes.';
+---
+<BaseLayout title={title} description={description}>
+  <h1>Non-Compete Laws by State</h1>
+  <p>Non-compete enforceability varies dramatically by state. Below is a quick-reference snapshot. For narrative coverage of how each state's courts apply these laws in practice, see <a href="/guides/state-noncompete-laws">State non-compete laws</a>.</p>
+
+  <h2>States where non-competes are largely unenforceable against employees</h2>
+  <ul>
+    <li><strong>California</strong> — Cal. Bus. &amp; Prof. Code &sect; 16600. Void with narrow exceptions (sale of business).</li>
+    <li><strong>North Dakota</strong> — N.D. Cent. Code &sect; 9-08-06. Similar to California.</li>
+    <li><strong>Oklahoma</strong> — 15 Okla. Stat. &sect; 219A. Strict; non-solicitation only typically allowed.</li>
+    <li><strong>Minnesota</strong> — As of 2023, post-employment non-competes are unenforceable for new agreements.</li>
+  </ul>
+
+  <h2>States with low-wage/low-income exemptions</h2>
+  <p>Several states have enacted statutes exempting low-wage workers from non-compete enforcement. Thresholds vary:</p>
+  <ul>
+    <li><strong>Illinois</strong> — exempts workers earning under $75,000/year (2026 threshold)</li>
+    <li><strong>Maryland</strong> — exempts workers earning under $15/hour or $31,200/year</li>
+    <li><strong>Massachusetts</strong> — requires "garden leave" (continued pay) or other consideration; broader restrictions on physicians, lawyers, etc.</li>
+    <li><strong>Virginia</strong> — exempts low-wage workers; specific salary thresholds adjusted annually</li>
+    <li><strong>Washington</strong> — exempts workers under specific salary thresholds; restrictions on duration and geography</li>
+  </ul>
+
+  <h2>States where non-competes are generally enforceable (with reasonableness review)</h2>
+  <p>Most states enforce non-competes provided they're "reasonable" in scope, duration, and geographic area:</p>
+  <ul>
+    <li>Texas, Florida, Georgia, New York, Pennsylvania, Ohio, and most others</li>
+    <li>Courts apply a multi-factor reasonableness test</li>
+    <li>Some allow "blue penciling" or reformation (rewriting overbroad clauses); others void unreasonable clauses entirely</li>
+  </ul>
+
+  <h2>Industry-specific exemptions in many states</h2>
+  <p>Many states have carve-outs for specific industries — most commonly:</p>
+  <ul>
+    <li><strong>Physicians and other healthcare professionals</strong></li>
+    <li><strong>Attorneys</strong> (ethics rules prohibit non-competes in most jurisdictions)</li>
+    <li><strong>Broadcasters</strong></li>
+  </ul>
+
+  <p>For practical advice on assessing your specific non-compete, see <a href="/learn">Learn</a> and our <a href="/guides/how-noncompetes-are-enforced">enforcement guide</a>.</p>
+</BaseLayout>

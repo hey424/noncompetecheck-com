@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'Methodology | noncompetecheck.com';
+const description = 'How we assess non-compete enforceability: the four-factor reasonableness test, state law variations, and the FTC rule\'s current status.';
+---
+<BaseLayout title={title} description={description}>
+  <h1>Methodology</h1>
+  <p>Our assessment applies the multi-factor reasonableness framework used by most US courts, weighted by your state's specific approach to non-compete enforcement.</p>
+
+  <h2>The four-factor framework</h2>
+  <ol>
+    <li><strong>Legitimate business interest.</strong> Courts ask whether the employer is protecting something genuine (trade secrets, customer relationships, specialized investment in training) versus simply suppressing competition. Generic "skill" or "experience" rarely qualifies.</li>
+    <li><strong>Geographic scope.</strong> Reasonableness scales with the employer's actual market. A regional manager might face a multi-state restriction; a local service worker shouldn't.</li>
+    <li><strong>Time duration.</strong> 6&ndash;12 months is widely considered reasonable. 2+ years faces stricter scrutiny. 5+ years is usually struck down.</li>
+    <li><strong>Hardship on the employee.</strong> Courts increasingly consider whether the restriction effectively forces career change or relocation.</li>
+  </ol>
+
+  <h2>State law overlay</h2>
+  <p>State law often overrides the federal framework. California, North Dakota, Oklahoma, and Minnesota generally void non-competes against employees regardless of how "reasonable" they appear. Other states apply the reasonableness test with their own variations.</p>
+  <p>See <a href="/reference">Reference</a> for state-by-state details.</p>
+
+  <h2>FTC rule considerations</h2>
+  <p>The FTC's 2024 non-compete rule remains subject to ongoing litigation. Our assessment doesn't assume federal preemption is operative in any given jurisdiction; we treat state law as the primary control.</p>
+
+  <h2>What we don't model</h2>
+  <p>Specific procedural defenses (waiver, estoppel, unclean hands), industry-specific federal regulations, and union-contract overlays. These require case-specific legal analysis.</p>
+</BaseLayout>

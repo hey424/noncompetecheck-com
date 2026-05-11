@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'Non-Compete Agreement Checker — Is Yours Enforceable? | noncompetecheck.com';
+const description = 'Free non-compete enforceability assessment. Check whether your non-compete agreement is likely enforceable under federal FTC rules and your state\'s specific non-compete laws.';
+---
+<BaseLayout title={title} description={description}>
+  <h1>Is Your Non-Compete Enforceable?</h1>
+  <p>Most non-compete agreements are less enforceable than employers want you to think. This free assessment walks through the key factors courts consider — geographic scope, time duration, the legitimate business interest, and your state's specific rules — to help you understand where you stand.</p>
+
+  <section aria-labelledby="assessment-heading">
+    <h2 id="assessment-heading">Run the assessment</h2>
+    <noscript>
+      <p><strong>Note:</strong> the interactive assessment requires JavaScript. Without it, you can still review the framework on this page and read our <a href="/guides/how-noncompetes-are-enforced">enforcement guide</a> to evaluate your situation.</p>
+    </noscript>
+    <div id="calculator-island">
+      <form class="calc-form" data-pilot-placeholder>
+        <label>What state were you employed in? <input type="text" placeholder="California" /></label>
+        <label>What was your role/seniority? <input type="text" placeholder="Senior software engineer" /></label>
+        <label>Geographic scope of the non-compete (miles or "any") <input type="text" placeholder="Anywhere in the US" /></label>
+        <label>Duration in months <input type="number" min="0" step="1" placeholder="12" /></label>
+        <label>Did you receive consideration (signing bonus, raise) for signing? <input type="text" placeholder="No" /></label>
+        <button type="button">Assess (interactive version loads with JS)</button>
+      </form>
+    </div>
+  </section>
+
+  <section>
+    <h2>How non-compete enforceability works</h2>
+    <p>US non-compete law is primarily a matter of state law, with significant variation. Courts generally apply a "reasonableness" test that considers four factors:</p>
+    <ul>
+      <li><strong>Legitimate business interest.</strong> Is the employer protecting something legitimate — trade secrets, customer relationships, specialized training they provided? Or are they just trying to prevent competition?</li>
+      <li><strong>Geographic scope.</strong> Is the area reasonable relative to where the employer actually does business?</li>
+      <li><strong>Time duration.</strong> Is the duration reasonable? 6&ndash;12 months is more defensible; 5 years is often struck down.</li>
+      <li><strong>Hardship on the employee.</strong> Does the non-compete unreasonably prevent the employee from earning a living?</li>
+    </ul>
+    <p>See our <a href="/methodology">methodology</a> for the legal framework and how each factor is weighed.</p>
+  </section>
+
+  <section>
+    <h2>State law matters enormously</h2>
+    <p>Some states are friendlier to non-competes than others. Key examples:</p>
+    <ul>
+      <li><strong>California:</strong> Non-competes against employees are largely void as a matter of law (Cal. Bus. &amp; Prof. Code &sect; 16600). With narrow exceptions for selling a business.</li>
+      <li><strong>North Dakota and Oklahoma:</strong> Similar to California — non-competes against employees are generally unenforceable.</li>
+      <li><strong>Texas:</strong> Enforceable but with strict requirements; reformation is allowed (courts can rewrite overbroad clauses).</li>
+      <li><strong>Florida:</strong> Generally enforceable with reasonableness review.</li>
+    </ul>
+    <p>See <a href="/reference">Reference</a> for the full state-by-state breakdown and <a href="/guides/state-noncompete-laws">State non-compete laws</a> for narrative coverage.</p>
+  </section>
+
+  <section>
+    <h2>The federal picture</h2>
+    <p>The FTC has taken steps to ban most non-competes federally, but litigation has clouded the outcome. As of mid-2026, the FTC rule's status varies by jurisdiction. Some federal courts have blocked it; others have not. State law continues to be the primary battleground until the federal picture clears.</p>
+    <p>For current state of federal regulation, see <a href="/learn">Learn</a>.</p>
+  </section>
+
+  <section>
+    <h2>Recent guides</h2>
+    <ul>
+      <li><a href="/guides/how-noncompetes-are-enforced">How non-competes are enforced</a></li>
+      <li><a href="/guides/state-noncompete-laws">State non-compete laws</a></li>
+      <li><a href="/guides/what-to-do-if-employer-enforces-noncompete">What to do if your employer enforces a non-compete</a></li>
+      <li><a href="/guides/common-noncompete-misconceptions">Common non-compete misconceptions</a></li>
+    </ul>
+  </section>
+
+  <style>
+    .calc-form { display:grid;gap:0.75rem;max-width:480px;margin:1rem 0; }
+    .calc-form label { display:grid;gap:0.25rem;font-size:0.95rem; }
+    .calc-form input { padding:0.5rem;font-size:1rem;border:1px solid var(--color-border);border-radius:4px; }
+    .calc-form button { padding:0.6rem 1rem;background:var(--color-accent);color:white;border:none;border-radius:4px;cursor:pointer;font-size:1rem; }
+  </style>
+</BaseLayout>

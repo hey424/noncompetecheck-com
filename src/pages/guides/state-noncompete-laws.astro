@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const title = 'State Non-Compete Laws | noncompetecheck.com';
+const description = 'How state non-compete laws differ: California\'s ban, low-wage exemptions, "blue penciling" jurisdictions, and industry carve-outs.';
+---
+<BaseLayout title={title} description={description}>
+  <h1>State Non-Compete Laws</h1>
+  <p>Non-compete law is primarily a matter of state law, with significant variation. Here's the landscape.</p>
+
+  <h2>States that void most non-competes against employees</h2>
+  <p><strong>California</strong> is the most worker-friendly. Cal. Bus. &amp; Prof. Code &sect; 16600 voids most non-competes; only sale-of-business clauses survive. California courts have applied this aggressively even against out-of-state contracts that name another state's law.</p>
+  <p><strong>North Dakota</strong> (N.D. Cent. Code &sect; 9-08-06) and <strong>Oklahoma</strong> (15 Okla. Stat. &sect; 219A) have similar broad prohibitions. Non-solicitation may still be enforceable in narrower form.</p>
+  <p><strong>Minnesota</strong> joined this group in 2023 — new non-competes (post-employment restrictions) signed after a certain date are unenforceable.</p>
+
+  <h2>States with wage-based exemptions</h2>
+  <p>Several states exempt low-wage workers regardless of the clause's "reasonableness":</p>
+  <ul>
+    <li><strong>Illinois:</strong> threshold (recently $75,000/year) below which non-competes are void</li>
+    <li><strong>Maryland:</strong> exempts workers under $15/hour or $31,200/year</li>
+    <li><strong>Virginia:</strong> low-wage exemption with annual adjustments</li>
+    <li><strong>Washington:</strong> exempts workers under specific thresholds and restricts duration</li>
+  </ul>
+
+  <h2>Massachusetts: hybrid approach</h2>
+  <p>Massachusetts (2018 statute) requires consideration like "garden leave" (continued pay during the restriction period) or other fair consideration. Also has specific exemptions for healthcare, lawyers, broadcasters, and some categories.</p>
+
+  <h2>"Blue penciling" vs. "all or nothing" states</h2>
+  <p>Some states allow courts to "blue pencil" — rewrite an overbroad non-compete to make it reasonable. Others apply an "all or nothing" approach — if the clause is unreasonable as written, the entire clause fails.</p>
+  <p><strong>Blue penciling allowed:</strong> Texas (statutorily), Pennsylvania, others.</p>
+  <p><strong>All-or-nothing:</strong> Wisconsin, Virginia (in practice), others.</p>
+
+  <h2>Industry-specific carve-outs in many states</h2>
+  <ul>
+    <li><strong>Physicians:</strong> Many states limit or ban non-competes for physicians.</li>
+    <li><strong>Attorneys:</strong> ABA Model Rules prohibit non-competes in most states (with retirement exception).</li>
+    <li><strong>Broadcasters:</strong> Some states have specific protections.</li>
+  </ul>
+
+  <p>For your specific state, see <a href="/reference">Reference</a>.</p>
+</BaseLayout>
