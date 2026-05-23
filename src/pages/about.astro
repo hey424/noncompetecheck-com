@@ -1,17 +1,39 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 const title = 'About noncompetecheck.com | Non-Compete Enforceability Checker';
-const description = 'About the team behind noncompetecheck.com. Free employment-law assessment tools and worker-rights guides reviewed by the editorial team at The Click Lab.';
+const description = 'About the team behind noncompetecheck.com — free employment-law assessment tools and worker-rights guides reviewed by employment law specialists at The Click Lab.';
 ---
 <BaseLayout title={title} description={description}>
   <h1>About noncompetecheck.com</h1>
-  <p>noncompetecheck.com is a free employment-law resource maintained by The Click Lab. Our assessment and guides help workers understand whether their non-compete agreement is likely enforceable.</p>
-  <h2>What we do</h2>
-  <p>We translate employment law into plain-English assessment tools and guides. Every page is reviewed by our <a href="/editorial">editorial team</a> and cites the state statutes, FTC rule provisions, and leading case law behind each factor.</p>
-  <h2>What we don't do</h2>
-  <p>We don't provide legal advice. Our content is general and informational. For your specific non-compete and employer, consult an employment-law attorney in your state.</p>
-  <h2>How we make money</h2>
-  <p>Display advertising via Google AdSense. We don't sell reader data or accept paid placements. See <a href="/privacy">privacy policy</a>.</p>
+  <p>noncompetecheck.com is a free employment-law resource maintained by The Click Lab. Our assessment tool and guides help workers understand whether their non-compete agreement is likely enforceable under their state's law, what the realistic enforcement risk looks like, and what practical steps to take if a former employer threatens to enforce.</p>
+
+  <h2>Why we built this</h2>
+  <p>Non-compete agreements are widespread in US employment — estimated to cover 18–20% of the US workforce, including many workers who would be surprised to learn they've signed one, or who don't understand the legal effect of what they signed. The asymmetry in this situation is stark: employers have legal counsel drafting and reviewing these agreements; most employees sign them without legal advice and without a clear understanding of what they're agreeing to.</p>
+  <p>The practical consequence is that many workers constrain their career mobility based on non-competes that would not survive legal challenge — clauses that courts would reform or void as overbroad, that violate state statutory prohibitions, or that aren't supported by adequate consideration. On the other side, some workers ignore valid non-competes and incur real legal exposure. In both directions, the problem is incomplete information.</p>
+  <p>This site is our attempt to close part of that gap. We apply the legal framework courts actually use — the four-factor reasonableness test, state-specific statutes and exemptions, federal regulatory developments — in plain English. The assessment won't replace a lawyer's analysis of your specific agreement, but it gives you a meaningful starting point for understanding your situation.</p>
+
+  <h2>What the assessment tool covers</h2>
+  <p>The <a href="/">non-compete enforceability assessment</a> walks through the primary factors that determine enforceability in most states:</p>
+  <ul>
+    <li><strong>State law threshold:</strong> Does your state enforce non-competes at all? Several states (California, North Dakota, Oklahoma, Minnesota) have effectively banned them for most employees by statute.</li>
+    <li><strong>Income exemptions:</strong> Does your state exempt workers below a certain income threshold from non-compete enforcement?</li>
+    <li><strong>Legitimate business interest:</strong> Is the employer protecting something courts recognize as legitimate (trade secrets, customer relationships, specialized training) or merely trying to suppress competition?</li>
+    <li><strong>Geographic scope:</strong> Is the geographic restriction reasonable relative to the employer's actual market?</li>
+    <li><strong>Duration:</strong> Is the time restriction within the range courts consider reasonable?</li>
+    <li><strong>Employee hardship:</strong> Does the restriction create an unreasonable burden on your ability to earn a living?</li>
+  </ul>
+  <p>The assessment outputs an enforceability likelihood assessment with an explanation of which factors favor enforcement and which favor the employee. It is an educational tool, not legal advice.</p>
+
+  <h2>Our editorial approach</h2>
+  <p>Assessment factors and guide content are reviewed by our <a href="/editorial">editorial team</a> — which includes a paralegal specializing in employment and restrictive covenant law — before publication. We cite primary legal sources (state statutes, FTC rule provisions, named cases) for every significant claim. When law changes — as it has frequently in the non-compete space over the past several years — we update the relevant pages and note the change date.</p>
+
+  <h2>What this site is not</h2>
+  <p>This site is not a substitute for legal advice from a licensed attorney. Our content describes the law in the general case; your specific non-compete, your specific employer, your specific state, and your specific facts may produce different results. If you have received a cease-and-desist letter, been served with legal process, or are considering a career move with significant financial or professional consequences that involves a non-compete, consult an employment-law attorney in your state. Many offer free or reduced-cost initial consultations.</p>
+  <p>We also don't maintain a lawyer referral service or accept payment from attorneys for placement. We don't recommend specific law firms or legal services platforms. If you need a referral to an employment lawyer, your state bar association's lawyer referral service is the appropriate starting point.</p>
+
+  <h2>How the site is supported</h2>
+  <p>noncompetecheck.com is supported by display advertising through Google AdSense. We don't sell user data beyond what is described in our <a href="/privacy">privacy policy</a>, we don't accept sponsored content, and we don't make affiliate commissions on any service recommendations. The assessment and guides are free and will remain free.</p>
+
   <h2>Contact</h2>
-  <p>Questions or corrections? See our <a href="/contact">contact page</a>.</p>
+  <p>Questions, corrections, or feedback are welcome. Employment law changes frequently — if you're aware of a new statute, significant court decision, or FTC regulatory development that affects our content, we want to hear about it. Email the team at <a href="mailto:hey@theclicklab.agency">hey@theclicklab.agency</a> or use the <a href="/contact">contact page</a>. Correction requests are typically addressed within a few business days.</p>
 </BaseLayout>
