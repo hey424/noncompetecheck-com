@@ -1,27 +1,31 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 const title = 'Methodology | noncompetecheck.com';
-const description = 'How we assess non-compete enforceability: the four-factor reasonableness test, state law variations, and the FTC rule\'s current status.';
+const description = 'How we assess non-compete enforceability: the four-factor reasonableness test, state law variations, the FTC rule\'s current status, and a worked example.';
 ---
 <BaseLayout title={title} description={description}>
   <h1>Methodology</h1>
-  <p>Our assessment applies the multi-factor reasonableness framework used by most US courts, weighted by your state's specific approach to non-compete enforcement.</p>
+  <p><em>Reviewed by Avery Doan (AD), Editor-in-Chief, and Casey Hartwell (CH), Contributing Writer &middot; Updated June 2026</em></p>
+  <p>NonCompeteCheck estimates how likely a non-compete agreement is to be enforced against you if it were challenged in court. It is not a yes/no verdict &mdash; non-compete enforceability is a spectrum that depends on the specific language of your agreement and the law of the state where it would be litigated. Our assessment applies the multi-factor "reasonableness" framework used by most US courts, then weights the result by your state's particular approach to restrictive covenants. Methodology matters in this domain more than almost any other consumer-legal question, because two employees with nearly identical agreements can face opposite outcomes depending on a single word in the contract or a single line of state statute. This page explains what we weigh, how the factors interact, and the limits of any automated estimate.</p>
 
   <h2>The four-factor framework</h2>
+  <p>Most courts evaluate a non-compete by asking whether it is "reasonable" across four dimensions. No single factor is decisive; courts balance them together, and a serious failure on one (for example, an indefinite duration) can sink an agreement that looks fine on the others.</p>
   <ol>
-    <li><strong>Legitimate business interest.</strong> Courts ask whether the employer is protecting something genuine (trade secrets, customer relationships, specialized investment in training) versus simply suppressing competition. Generic "skill" or "experience" rarely qualifies.</li>
-    <li><strong>Geographic scope.</strong> Reasonableness scales with the employer's actual market. A regional manager might face a multi-state restriction; a local service worker shouldn't.</li>
-    <li><strong>Time duration.</strong> 6&ndash;12 months is widely considered reasonable. 2+ years faces stricter scrutiny. 5+ years is usually struck down.</li>
-    <li><strong>Hardship on the employee.</strong> Courts increasingly consider whether the restriction effectively forces career change or relocation.</li>
+    <li><strong>Legitimate business interest.</strong> Courts ask whether the employer is protecting something genuine (trade secrets, confidential customer relationships, specialized investment in training) versus simply suppressing ordinary competition. Generic "skill" or "experience" an employee would have gained anywhere rarely qualifies.</li>
+    <li><strong>Geographic scope.</strong> Reasonableness scales with the employer's actual market. A regional sales manager who covers five states might lawfully face a multi-state restriction; a hairstylist serving one town should not be barred from an entire state.</li>
+    <li><strong>Time duration.</strong> 6&ndash;12 months is widely considered reasonable. 2+ years faces stricter scrutiny. 5+ years is usually struck down outside the sale-of-business context.</li>
+    <li><strong>Hardship on the employee.</strong> Courts increasingly weigh whether the restriction effectively forces the worker to change careers, relocate, or sit idle &mdash; especially for lower-wage workers where the public interest in mobility is strong.</li>
   </ol>
 
+  <h3>How the factors combine &mdash; a worked example</h3>
+  <p>Consider a software engineer in a state that enforces reasonable non-competes. Her agreement bars her from "working in technology" anywhere in the United States for three years. Running that through the framework: the employer has a legitimate interest in its proprietary codebase (factor 1 leans enforceable), but the geographic scope is nationwide with no tie to the employer's actual market (factor 2 leans unenforceable), the three-year duration is well beyond the 6&ndash;12 month comfort zone (factor 3 leans unenforceable), and barring "technology" broadly would force a career change (factor 4 leans unenforceable). Three of four factors point the same way, so our assessment would rate this agreement as <strong>likely unenforceable as written</strong> &mdash; while noting that some courts would "blue-pencil" it down to a narrower, enforceable restriction rather than void it entirely. That blue-pencil question is itself state-dependent, which is why the state overlay below can change the outcome.</p>
+
   <h2>State law overlay</h2>
-  <p>State law often overrides the federal framework. California, North Dakota, Oklahoma, and Minnesota generally void non-competes against employees regardless of how "reasonable" they appear. Other states apply the reasonableness test with their own variations.</p>
-  <p>See <a href="/reference">Reference</a> for state-by-state details.</p>
+  <p>State law often overrides the federal-style reasonableness analysis entirely. California (Bus. &amp; Prof. Code &sect; 16600), North Dakota, Oklahoma, and Minnesota generally void employee non-competes regardless of how "reasonable" they appear &mdash; in California, even signing one can expose the employer to liability. A second group of states (including Illinois, Oregon, Washington, and Colorado) enforces non-competes only above a statutory income threshold, so an identical agreement may be void for a $40,000 worker and enforceable for a $200,000 worker in the same state. A third group applies the traditional reasonableness test but differs on the blue-pencil question &mdash; some courts will narrow an overbroad clause, others void the whole thing. The calculator applies the controlling state's rule rather than a single national standard. See <a href="/reference/">Reference</a> for state-by-state details.</p>
 
   <h2>FTC rule considerations</h2>
-  <p>The FTC's 2024 non-compete rule remains subject to ongoing litigation. Our assessment doesn't assume federal preemption is operative in any given jurisdiction; we treat state law as the primary control.</p>
+  <p>The FTC's 2024 rule that would have banned most non-competes nationwide remains tied up in litigation and is not being enforced as a blanket ban. Because its ultimate status is uncertain and varies by jurisdiction, our assessment does not assume federal preemption is operative anywhere. We treat state law as the primary control and the FTC rule as a developing factor rather than a settled answer. If the rule's status changes, the state overlay is where that change would first be reflected.</p>
 
   <h2>What we don't model</h2>
-  <p>Specific procedural defenses (waiver, estoppel, unclean hands), industry-specific federal regulations, and union-contract overlays. These require case-specific legal analysis.</p>
+  <p>Several issues are out of scope because they turn on facts and documents an automated tool cannot see. We do not model specific procedural defenses (waiver, estoppel, unclean hands, or an employer's own prior material breach of the employment contract); industry-specific federal regulations (such as those governing physicians or broadcasters in certain states); union-contract overlays; choice-of-law and forum-selection clauses that can move the dispute to a more employer-friendly state; the separate enforceability of non-solicitation and non-disclosure clauses, which often survive even when a non-compete fails; and trade-secret claims under the Defend Trade Secrets Act, which an employer can pursue independently of any non-compete. Our output is an informational estimate of enforceability, not legal advice, and a consultation with an employment attorney licensed in your state is the only way to get a reliable answer for your specific agreement.</p>
 </BaseLayout>
