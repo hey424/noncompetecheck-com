@@ -1,31 +1,102 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 const title = 'Methodology | noncompetecheck.com';
-const description = 'How we assess non-compete enforceability: the four-factor reasonableness test, state law variations, the FTC rule\'s current status, and a worked example.';
+const description = 'How noncompetecheck.com assesses non-compete enforceability: the four-factor reasonableness test, state law overlays, FTC rule status, and what the tool does not model.';
 ---
 <BaseLayout title={title} description={description}>
   <h1>Methodology</h1>
-  <p><em>Reviewed by Avery Doan (AD), Editor-in-Chief, and Casey Hartwell (CH), Contributing Writer &middot; Updated June 2026</em></p>
-  <p>NonCompeteCheck estimates how likely a non-compete agreement is to be enforced against you if it were challenged in court. It is not a yes/no verdict &mdash; non-compete enforceability is a spectrum that depends on the specific language of your agreement and the law of the state where it would be litigated. Our assessment applies the multi-factor "reasonableness" framework used by most US courts, then weights the result by your state's particular approach to restrictive covenants. Methodology matters in this domain more than almost any other consumer-legal question, because two employees with nearly identical agreements can face opposite outcomes depending on a single word in the contract or a single line of state statute. This page explains what we weigh, how the factors interact, and the limits of any automated estimate.</p>
+  <p><em>Reviewed by Avery Doan (AD), Editor-in-Chief &amp; Restrictive Covenants Lead. Updated May 2026.</em></p>
 
-  <h2>The four-factor framework</h2>
-  <p>Most courts evaluate a non-compete by asking whether it is "reasonable" across four dimensions. No single factor is decisive; courts balance them together, and a serious failure on one (for example, an indefinite duration) can sink an agreement that looks fine on the others.</p>
-  <ol>
-    <li><strong>Legitimate business interest.</strong> Courts ask whether the employer is protecting something genuine (trade secrets, confidential customer relationships, specialized investment in training) versus simply suppressing ordinary competition. Generic "skill" or "experience" an employee would have gained anywhere rarely qualifies.</li>
-    <li><strong>Geographic scope.</strong> Reasonableness scales with the employer's actual market. A regional sales manager who covers five states might lawfully face a multi-state restriction; a hairstylist serving one town should not be barred from an entire state.</li>
-    <li><strong>Time duration.</strong> 6&ndash;12 months is widely considered reasonable. 2+ years faces stricter scrutiny. 5+ years is usually struck down outside the sale-of-business context.</li>
-    <li><strong>Hardship on the employee.</strong> Courts increasingly weigh whether the restriction effectively forces the worker to change careers, relocate, or sit idle &mdash; especially for lower-wage workers where the public interest in mobility is strong.</li>
-  </ol>
+  <p>The noncompetecheck.com assessment applies the multi-factor reasonableness framework used by courts in most US states, adjusted for your state's specific approach to non-compete enforcement and the current federal regulatory landscape. This page documents the legal framework, how each factor is evaluated, the state law overlay that can override the general framework, and the significant limitations of any automated assessment tool for legal questions.</p>
 
-  <h3>How the factors combine &mdash; a worked example</h3>
-  <p>Consider a software engineer in a state that enforces reasonable non-competes. Her agreement bars her from "working in technology" anywhere in the United States for three years. Running that through the framework: the employer has a legitimate interest in its proprietary codebase (factor 1 leans enforceable), but the geographic scope is nationwide with no tie to the employer's actual market (factor 2 leans unenforceable), the three-year duration is well beyond the 6&ndash;12 month comfort zone (factor 3 leans unenforceable), and barring "technology" broadly would force a career change (factor 4 leans unenforceable). Three of four factors point the same way, so our assessment would rate this agreement as <strong>likely unenforceable as written</strong> &mdash; while noting that some courts would "blue-pencil" it down to a narrower, enforceable restriction rather than void it entirely. That blue-pencil question is itself state-dependent, which is why the state overlay below can change the outcome.</p>
+  <h2>Step 1: The threshold question — does your state enforce non-competes at all?</h2>
+  <p>Before applying the reasonableness test, the assessment checks whether your state's law allows non-compete enforcement in the first instance. Several states have effectively removed non-compete enforceability by statute:</p>
+  <ul>
+    <li><strong>California:</strong> Cal. Bus. &amp; Prof. Code § 16600 voids non-competes against employees with narrow exceptions (sale of business, dissolution of partnership). California courts have interpreted this provision broadly, including against out-of-state agreements that designate another state's law when the employee worked in California.</li>
+    <li><strong>North Dakota:</strong> N.D. Cent. Code § 9-08-06. Similar broad prohibition; non-solicitation may be narrowly enforced in some circumstances.</li>
+    <li><strong>Oklahoma:</strong> 15 Okla. Stat. § 219A. Strict prohibition on non-competes against employees; non-solicitation of specific customers may survive.</li>
+    <li><strong>Minnesota:</strong> As of 2023, post-employment non-compete agreements entered into after the effective date of the statute are void. Pre-2023 agreements are analyzed under prior case law.</li>
+  </ul>
+  <p>If you worked in one of these states, the analysis often ends here — the clause is unlikely to be enforced regardless of its specific terms. The assessment still notes the caveats (trade-secret claims are separate, California federal-court complications exist, etc.) because a state-law void on the non-compete doesn't eliminate all risk.</p>
 
-  <h2>State law overlay</h2>
-  <p>State law often overrides the federal-style reasonableness analysis entirely. California (Bus. &amp; Prof. Code &sect; 16600), North Dakota, Oklahoma, and Minnesota generally void employee non-competes regardless of how "reasonable" they appear &mdash; in California, even signing one can expose the employer to liability. A second group of states (including Illinois, Oregon, Washington, and Colorado) enforces non-competes only above a statutory income threshold, so an identical agreement may be void for a $40,000 worker and enforceable for a $200,000 worker in the same state. A third group applies the traditional reasonableness test but differs on the blue-pencil question &mdash; some courts will narrow an overbroad clause, others void the whole thing. The calculator applies the controlling state's rule rather than a single national standard. See <a href="/reference/">Reference</a> for state-by-state details.</p>
+  <h2>Step 2: Wage and income exemptions</h2>
+  <p>Several states that otherwise enforce non-competes exempt workers below certain income thresholds:</p>
+  <ul>
+    <li><strong>Illinois:</strong> Non-competes are void for workers earning under $75,000/year (threshold subject to annual adjustment). Non-solicitation clauses void for workers under $45,000/year.</li>
+    <li><strong>Maryland:</strong> Non-competes unenforceable for workers earning under $15/hour or $31,200/year.</li>
+    <li><strong>Virginia:</strong> Low-wage workers exempted; threshold adjusted annually.</li>
+    <li><strong>Washington:</strong> Caps on duration (maximum 18 months for non-competes); void for workers under specific salary thresholds; independent contractors have a separate (higher) threshold.</li>
+    <li><strong>Massachusetts:</strong> No salary exemption per se, but requires "garden leave" (continued pay during the restriction period, typically 50% of base salary) or equivalent consideration for enforcement.</li>
+  </ul>
+  <p>If your income falls below your state's threshold, the assessment flags this as a strong non-enforcement indicator. It does not guarantee the clause is void — applying the law to specific facts requires a licensed attorney — but it is a significant favorable factor.</p>
 
-  <h2>FTC rule considerations</h2>
-  <p>The FTC's 2024 rule that would have banned most non-competes nationwide remains tied up in litigation and is not being enforced as a blanket ban. Because its ultimate status is uncertain and varies by jurisdiction, our assessment does not assume federal preemption is operative anywhere. We treat state law as the primary control and the FTC rule as a developing factor rather than a settled answer. If the rule's status changes, the state overlay is where that change would first be reflected.</p>
+  <h2>Step 3: The four-factor reasonableness test</h2>
+  <p>For states that enforce non-competes subject to reasonableness review, courts apply a multi-factor balancing test. The assessment evaluates each factor based on your inputs:</p>
 
-  <h2>What we don't model</h2>
-  <p>Several issues are out of scope because they turn on facts and documents an automated tool cannot see. We do not model specific procedural defenses (waiver, estoppel, unclean hands, or an employer's own prior material breach of the employment contract); industry-specific federal regulations (such as those governing physicians or broadcasters in certain states); union-contract overlays; choice-of-law and forum-selection clauses that can move the dispute to a more employer-friendly state; the separate enforceability of non-solicitation and non-disclosure clauses, which often survive even when a non-compete fails; and trade-secret claims under the Defend Trade Secrets Act, which an employer can pursue independently of any non-compete. Our output is an informational estimate of enforceability, not legal advice, and a consultation with an employment attorney licensed in your state is the only way to get a reliable answer for your specific agreement.</p>
+  <h3>Factor 1: Legitimate business interest</h3>
+  <p>This is the gating question in most jurisdictions. An employer must demonstrate a legitimate protectable interest that the non-compete actually serves — not a generic desire to prevent competition. Recognized legitimate interests across most states include:</p>
+  <ul>
+    <li><strong>Trade secrets and confidential information:</strong> Proprietary formulas, customer data, pricing models, manufacturing processes, or other information that derives economic value from its secrecy. This is the strongest legitimate interest and the most commonly cited in enforcement actions.</li>
+    <li><strong>Customer relationships:</strong> A sales employee who developed close customer relationships that followed them personally, using company resources and time, at the employer's expense. The key is whether the relationship is genuinely attributable to the company's investment (not the employee's independent reputation and skill).</li>
+    <li><strong>Specialized training:</strong> Employer-provided training that gives the employee skills they wouldn't otherwise have developed and that materially benefited them. Generic on-the-job learning doesn't qualify; specialized technical training programs or certifications paid for by the employer carry more weight.</li>
+  </ul>
+  <p>What does NOT qualify as a legitimate business interest: the general desire to prevent competition, preventing a good employee from leaving, protecting against knowledge the employee would naturally develop in any similar role, or protecting "goodwill" that is primarily personal to the employee rather than the employer.</p>
+
+  <h3>Factor 2: Geographic scope</h3>
+  <p>The geographic restriction must be reasonably related to the employer's actual business reach. A regional HVAC contractor cannot justify a nationwide restriction; a national software company has a stronger basis for a broader geographic scope. Key considerations:</p>
+  <ul>
+    <li>Restrictions limited to specific cities or counties where the employer operates are generally more defensible than statewide or national restrictions.</li>
+    <li>"No geographic limit" or "worldwide" restrictions face high scrutiny. Some courts will reform them to cover only areas where the employer actually competes; others will void the clause entirely.</li>
+    <li>The employee's actual scope of work matters: a local branch manager has a harder time justifying why a national restriction was necessary for their role.</li>
+    <li>Industry matters: certain industries are inherently national (financial services, major technology platforms), providing stronger basis for broader restrictions.</li>
+  </ul>
+
+  <h3>Factor 3: Time duration</h3>
+  <p>Courts have established rough benchmarks for "reasonable" duration across many years of case law:</p>
+  <ul>
+    <li><strong>6 months or less:</strong> Generally considered reasonable in most jurisdictions and most roles.</li>
+    <li><strong>6–12 months:</strong> Standard commercial range. Widely enforced across most states for most employee roles.</li>
+    <li><strong>12–24 months:</strong> Scrutinized more closely, particularly for lower-level employees. Senior executives, executives with access to long-cycle trade secrets, or key relationship holders may support this range.</li>
+    <li><strong>24–36 months:</strong> Faces significant scrutiny; requires strong justification (typically trade secrets with a long competitive life or very senior executives).</li>
+    <li><strong>3+ years:</strong> Often struck down or reformed. A 5-year non-compete is rarely enforceable outside of unusual circumstances such as sale-of-business non-competes.</li>
+  </ul>
+
+  <h3>Factor 4: Hardship on the employee</h3>
+  <p>Courts increasingly consider whether the restriction effectively prevents the employee from earning a living in their field. A non-compete that would effectively require a career change or relocation to another state creates a hardship analysis that weighs against enforcement. Key factors:</p>
+  <ul>
+    <li>How specialized is the employee's skill set? A highly specialized professional with few transferable skills faces greater hardship from a broad non-compete than a generalist.</li>
+    <li>Does the restriction cover the employee's entire field, or only a subset of competitors? An overbroad definition of "competitor" can sweep in roles that pose little genuine competitive threat.</li>
+    <li>Geographic hardship: in rural markets with few employers, even a modest geographic restriction may effectively prevent employment in the field.</li>
+  </ul>
+
+  <h2>Step 4: Blue penciling vs. all-or-nothing reformation</h2>
+  <p>When a court determines a non-compete is overbroad, the available remedies depend on state law:</p>
+  <ul>
+    <li><strong>Blue penciling (statutory or court-discretion):</strong> The court rewrites the clause to make it reasonable — narrowing the geographic scope, reducing the duration, or limiting the prohibited activities. Texas (by statute), Pennsylvania, and several other states allow this. Blue penciling means that even an overbroad non-compete may be partially enforced after judicial modification, which reduces the employee's practical defense.</li>
+    <li><strong>All-or-nothing / void if overbroad:</strong> Some states (Wisconsin, Virginia in practice, others) apply an approach where an unreasonable clause fails entirely — the court does not rewrite it. If your non-compete is overbroad in an all-or-nothing state, the employer gets nothing from enforcement attempts.</li>
+    <li><strong>"Reasonable as applied" testing:</strong> A middle approach where the court doesn't rewrite the clause but does consider whether the specific conduct at issue falls within the reasonable scope even if the clause as written is broader than necessary.</li>
+  </ul>
+
+  <h2>Step 5: The FTC rule and current federal status</h2>
+  <p>The FTC issued a final rule in April 2024 banning most non-compete agreements nationwide under Section 5 of the FTC Act. The rule would have retroactively voided existing non-competes and required employers to notify affected employees. However, the rule faced immediate legal challenges:</p>
+  <ul>
+    <li>A Texas federal court (Ryan LLC v. FTC, N.D. Tex.) issued a nationwide preliminary injunction blocking enforcement in August 2024, and subsequently vacated the rule.</li>
+    <li>Other federal district courts have issued conflicting rulings.</li>
+    <li>The appellate court landscape and the FTC's response continued to evolve through 2025–2026.</li>
+  </ul>
+  <p>The assessment's position: we do not assume the FTC rule is operative in any given jurisdiction. Our assessment treats state law as the primary control. If the FTC rule becomes fully operative in your jurisdiction, it would provide an additional basis for challenging non-enforcement — but it is not currently a reliable basis for ignoring a clause that would otherwise be enforceable under your state's law.</p>
+
+  <h2>Step 6: What we don't model</h2>
+  <p>This assessment is an educational tool, not legal advice. Significant factors that require case-specific legal analysis and cannot be modeled in an automated tool:</p>
+  <ul>
+    <li><strong>Procedural defenses:</strong> Waiver (employer conduct inconsistent with enforcement), estoppel (employer representations about the agreement), laches (unreasonable delay in enforcement).</li>
+    <li><strong>Consideration adequacy:</strong> Whether the specific consideration provided (a signing bonus of $X, a raise of $Y) was adequate given your state's requirements and the scope of the restriction.</li>
+    <li><strong>Choice of law disputes:</strong> If your employment contract designates one state's law but you work in another, which state's law controls is often a complex litigation issue.</li>
+    <li><strong>Trade secret overlap:</strong> A void non-compete doesn't eliminate trade-secret claims. The Defend Trade Secrets Act (federal) and state Uniform Trade Secrets Act provisions apply independently.</li>
+    <li><strong>Industry-specific regulations:</strong> Federal regulations in financial services (FINRA rules on compensation clawbacks), healthcare, and other regulated industries can interact with non-compete enforceability in complex ways.</li>
+    <li><strong>Union contract provisions:</strong> Collective bargaining agreements can preempt, limit, or modify non-compete enforceability for covered employees.</li>
+  </ul>
+  <p>For any non-compete situation with real consequences — a job offer you need to decline, an enforcement threat from a former employer, or a career move with significant compensation implications — consult a licensed employment-law attorney in your state. The cost of an attorney consultation is almost always small relative to the career consequences of getting this wrong.</p>
+
+  <p>Return to the <a href="/">assessment tool</a>, read the <a href="/reference">state-by-state reference</a>, or see <a href="/guides/what-to-do-if-employer-enforces-noncompete">what to do if your employer enforces a non-compete</a>.</p>
 </BaseLayout>

@@ -1,40 +1,94 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 const title = 'State Non-Compete Laws | noncompetecheck.com';
-const description = 'How state non-compete laws differ: California\'s ban, low-wage exemptions, "blue penciling" jurisdictions, and industry carve-outs.';
+const description = 'How state non-compete laws differ: California\'s ban, low-wage exemptions, Massachusetts\'s garden-leave requirement, blue-penciling jurisdictions, and industry carve-outs.';
 ---
 <BaseLayout title={title} description={description}>
   <h1>State Non-Compete Laws</h1>
-  <p>Non-compete law is primarily a matter of state law, with significant variation. Here's the landscape.</p>
+  <p><em>Reviewed by Avery Doan (AD), Editor-in-Chief &amp; Restrictive Covenants Lead. Updated May 2026.</em></p>
 
-  <h2>States that void most non-competes against employees</h2>
-  <p><strong>California</strong> is the most worker-friendly. Cal. Bus. &amp; Prof. Code &sect; 16600 voids most non-competes; only sale-of-business clauses survive. California courts have applied this aggressively even against out-of-state contracts that name another state's law.</p>
-  <p><strong>North Dakota</strong> (N.D. Cent. Code &sect; 9-08-06) and <strong>Oklahoma</strong> (15 Okla. Stat. &sect; 219A) have similar broad prohibitions. Non-solicitation may still be enforceable in narrower form.</p>
-  <p><strong>Minnesota</strong> joined this group in 2023 — new non-competes (post-employment restrictions) signed after a certain date are unenforceable.</p>
+  <p>Non-compete law is primarily a matter of state law, with significant variation. The same clause — two-year restriction, 100-mile radius, any competitor — can be fully enforceable in Florida, completely void in California, and reformed to a shorter duration in Texas. Understanding your state's specific framework is the most important step in any non-compete analysis. This guide covers the major categories; for the quick-reference state table, see <a href="/reference">Reference</a>.</p>
+
+  <h2>States that broadly void non-competes against employees</h2>
+
+  <h3>California</h3>
+  <p>California is the gold standard of employee protection in the non-compete context. Cal. Bus. &amp; Prof. Code § 16600 declares void "every contract by which anyone is restrained from engaging in a lawful profession, trade, or business of any kind." California courts have interpreted this provision broadly and consistently, refusing to enforce post-employment non-competes regardless of how carefully they're drafted.</p>
+  <p>The narrow statutory exceptions: § 16601 (sale of business — the seller can agree not to compete with the business they sold), § 16602 (dissolution of partnership), and § 16602.5 (dissolution of LLC). These exceptions are for business sellers, not employees. A senior executive in California who signs a non-compete has the same legal protections as an entry-level worker — the prohibition is categorical.</p>
+  <p>Key practical nuances: (1) California courts have applied § 16600 to out-of-state employers who attempt to designate another state's law, particularly when the employee worked in California. The Edwards v. Arthur Andersen line of cases supports this approach. (2) As of 2024, California employers are required to notify current and former employees of void non-compete agreements. (3) Trade secret claims under the California Uniform Trade Secrets Act are separate and remain viable even when a non-compete is void. (4) Non-solicitation agreements in California have their own separate analysis and have faced increasing restrictions.</p>
+
+  <h3>North Dakota</h3>
+  <p>N.D. Cent. Code § 9-08-06 prohibits contracts restraining any person from exercising "a lawful profession, trade, or business." North Dakota courts have applied this prohibition to void most non-compete agreements. Non-solicitation of specific named customers may be enforceable in very narrow circumstances. North Dakota's approach is effectively as strong as California's but applies in a much smaller labor market.</p>
+
+  <h3>Oklahoma</h3>
+  <p>15 Okla. Stat. § 219A provides that no non-compete agreement shall be enforceable in Oklahoma. The statute creates one exception: agreements not to solicit specific, identified former customers may be enforceable if they meet strict requirements. Oklahoma's prohibition does not extend to prohibiting work for a competitor generally — only non-solicitation of specific customers survives.</p>
+
+  <h3>Minnesota (post-2023)</h3>
+  <p>A 2023 Minnesota statute voided post-employment non-compete agreements signed after the effective date (January 1, 2023). Agreements signed before that date are analyzed under prior Minnesota case law, which applied a reasonableness standard fairly favorable to employers in some circumstances. Non-solicitation provisions are not voided by the 2023 statute and may still be enforceable in Minnesota if they meet the pre-existing reasonableness standard.</p>
 
   <h2>States with wage-based exemptions</h2>
-  <p>Several states exempt low-wage workers regardless of the clause's "reasonableness":</p>
+
+  <h3>Illinois</h3>
+  <p>The Illinois Freedom to Work Act, significantly amended in 2021, creates a tiered system:</p>
   <ul>
-    <li><strong>Illinois:</strong> threshold (recently $75,000/year) below which non-competes are void</li>
-    <li><strong>Maryland:</strong> exempts workers under $15/hour or $31,200/year</li>
-    <li><strong>Virginia:</strong> low-wage exemption with annual adjustments</li>
-    <li><strong>Washington:</strong> exempts workers under specific thresholds and restricts duration</li>
+    <li>Non-compete agreements void for workers earning under $75,000/year (subject to annual adjustment)</li>
+    <li>Non-solicitation agreements void for workers earning under $45,000/year</li>
+    <li>All non-competes must be supported by adequate consideration beyond the initial employment offer (raising, bonus, or other benefit)</li>
+    <li>Employers must advise employees in writing to consult an attorney and give at least 14 days to review before signing</li>
+    <li>Non-competes are enforceable only to protect a "legitimate business interest" (specifically defined)</li>
   </ul>
+  <p>Illinois courts are permitted to reform non-competes under the 2021 Act, but they are not required to. The statute also allows attorney's fees for employees who prevail in enforcement actions, creating a significant deterrent to employer overreach.</p>
 
-  <h2>Massachusetts: hybrid approach</h2>
-  <p>Massachusetts (2018 statute) requires consideration like "garden leave" (continued pay during the restriction period) or other fair consideration. Also has specific exemptions for healthcare, lawyers, broadcasters, and some categories.</p>
+  <h3>Massachusetts</h3>
+  <p>The Massachusetts Noncompetition Agreement Act (2018) substantially changed the landscape for agreements signed after October 1, 2018:</p>
+  <ul>
+    <li>The employer must provide "garden leave" — continued payment of at least 50% of base salary during the restriction period — or other mutually agreed upon consideration</li>
+    <li>Maximum duration: 1 year (extended to 2 years for employees who breach fiduciary duties or steal property)</li>
+    <li>Non-competes against hourly (non-exempt) workers are prohibited</li>
+    <li>Students and interns are exempt</li>
+    <li>Employees terminated without cause or laid off may not be held to non-competes</li>
+    <li>The agreement must designate Massachusetts law and courts</li>
+    <li>Must be disclosed at the time of offer (or 10 days before start date, whichever is earlier) for new hires</li>
+  </ul>
+  <p>The garden-leave requirement significantly changes the economics of non-compete enforcement. An employer seeking a 1-year restriction must be willing to pay 50% of the employee's base salary for the full year — a meaningful financial commitment that limits the scope of non-compete provisions employers are willing to enforce.</p>
 
-  <h2>"Blue penciling" vs. "all or nothing" states</h2>
-  <p>Some states allow courts to "blue pencil" — rewrite an overbroad non-compete to make it reasonable. Others apply an "all or nothing" approach — if the clause is unreasonable as written, the entire clause fails.</p>
-  <p><strong>Blue penciling allowed:</strong> Texas (statutorily), Pennsylvania, others.</p>
-  <p><strong>All-or-nothing:</strong> Wisconsin, Virginia (in practice), others.</p>
+  <h2>"Blue penciling" versus "all or nothing" states</h2>
+  <p>When a court determines a non-compete is overbroad, two very different outcomes are possible depending on the state:</p>
+
+  <h3>Blue-penciling states (court rewrites the clause)</h3>
+  <p>Texas is the clearest example. The Texas Covenants Not to Compete Act (Bus. &amp; Com. Code § 15.51) explicitly requires courts to reform unreasonable clauses rather than void them. If a Texas court finds that a 3-year restriction should be 12 months, it rewrites the clause to 12 months and enforces the reformed version. Employees in Texas cannot rely on overbreadth as a complete defense — they can argue that the reformed clause doesn't reach their specific conduct, but the clause will survive in some form.</p>
+  <p>Pennsylvania, Georgia (post-2011 statute), and several other states also allow blue penciling either by statute or case law. The practical implication for employees: even a clearly overbroad non-compete in a blue-pencil state may result in partial enforcement. The question becomes not "is this enforceable?" but "what's the narrowest version the court would enforce, and does it reach my situation?"</p>
+
+  <h3>"All or nothing" states (void if overbroad)</h3>
+  <p>Wisconsin, Virginia (in practice), and some other states apply a stricter approach: if a non-compete is unreasonable as written, the entire clause fails. Courts do not rewrite it. Employees in these states have a stronger overbreadth defense — if the clause is demonstrably unreasonable, it's completely void.</p>
+  <p>The distinction matters significantly in litigation strategy. In an all-or-nothing state, attacking the scope and duration of the clause directly is the core defense strategy. In a blue-pencil state, the strategy shifts to arguing that even the reformed version doesn't reach your conduct.</p>
+
+  <h2>Florida: employer-favorable enforcement</h2>
+  <p>Florida (Fla. Stat. § 542.335) takes an unusually employer-favorable approach. Florida courts:</p>
+  <ul>
+    <li>Are directed to enforce non-competes that protect a legitimate business interest</li>
+    <li>Are prohibited from considering "public interest" or employee hardship in deciding whether to grant an injunction (a specific statutory limitation)</li>
+    <li>Apply presumptions: 6 months or less is presumptively reasonable; 2 years or less is presumptively reasonable for certain business interests; 3 years or less is presumptively reasonable for trade secrets</li>
+    <li>Allow blue penciling (reformation) for overbroad clauses</li>
+  </ul>
+  <p>Florida's framework is widely cited as among the most favorable to non-compete enforcement in the country. Employees in Florida facing non-compete disputes have a more difficult factual and legal environment than employees in most other states.</p>
+
+  <h2>New York: evolving skepticism</h2>
+  <p>New York applies a reasonableness standard but courts have become increasingly skeptical of broad non-competes, particularly for non-executive employees. New York courts require:</p>
+  <ul>
+    <li>A legitimate business interest — trade secrets or confidential customer information; general "skill and experience" does not qualify</li>
+    <li>The restriction must be no greater than necessary for that protection</li>
+    <li>The restriction must not impose undue hardship on the employee</li>
+    <li>The restriction must not be injurious to the public</li>
+  </ul>
+  <p>New York courts are particularly resistant to non-competes for lower-level employees and for employees who had minimal access to protectable proprietary information. New York has also been actively considering statutory reform as of mid-2026 that would significantly restrict non-compete enforcement, following the trend of other states.</p>
 
   <h2>Industry-specific carve-outs in many states</h2>
+  <p>Even states that generally enforce non-competes often create specific exemptions for professions with significant public interest:</p>
   <ul>
-    <li><strong>Physicians:</strong> Many states limit or ban non-competes for physicians.</li>
-    <li><strong>Attorneys:</strong> ABA Model Rules prohibit non-competes in most states (with retirement exception).</li>
-    <li><strong>Broadcasters:</strong> Some states have specific protections.</li>
+    <li><strong>Physicians and healthcare professionals:</strong> Colorado, Delaware, New Hampshire, Rhode Island, Tennessee (phasing in), and other states restrict or ban physician non-competes. The patient care rationale is compelling — when a physician leaves a practice, their patients should be able to continue their care relationship. Courts in many states apply heightened scrutiny to physician non-competes even without specific statutes. Where physician non-competes are enforceable, they often must contain patient-notification requirements.</li>
+    <li><strong>Attorneys:</strong> ABA Model Rule of Professional Conduct 5.6 prohibits non-compete agreements among lawyers that restrict a lawyer's right to practice after leaving a firm, with a narrow exception for retirement benefits. Most state ethics rules follow this model. A law firm's attempt to enforce a non-compete against a departing attorney would violate ethics rules in the vast majority of US jurisdictions.</li>
+    <li><strong>Broadcasters:</strong> Illinois and Connecticut have enacted specific restrictions on non-compete enforcement in the broadcasting industry. The concern is that broadcast talent is often locally identified and a broad non-compete would effectively remove them from the local market they serve.</li>
   </ul>
 
-  <p>For your specific state, see <a href="/reference">Reference</a>.</p>
+  <p>For your specific state and situation, use the <a href="/">assessment tool</a> for a quick analysis or see the <a href="/reference">state-by-state reference</a> for a quick-lookup format. If you're facing active enforcement, see <a href="/guides/what-to-do-if-employer-enforces-noncompete">what to do if your employer enforces a non-compete</a>.</p>
 </BaseLayout>

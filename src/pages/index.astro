@@ -5,7 +5,7 @@ const description = 'Free non-compete enforceability assessment. Check whether y
 ---
 <BaseLayout title={title} description={description}>
   <h1>Is Your Non-Compete Enforceable?</h1>
-  <p>Most non-compete agreements are less enforceable than employers want you to think. This free assessment walks through the key factors courts consider — geographic scope, time duration, the legitimate business interest, and your state's specific rules — to help you understand where you stand.</p>
+  <p>Most non-compete agreements are less enforceable than employers want you to think. This free assessment walks through the key factors courts consider — geographic scope, time duration, the legitimate business interest, and your state's specific rules — to give you an informed starting point for understanding your situation. The assessment reflects the four-factor reasonableness framework used by courts in most US states, adjusted for state-specific statutory rules.</p>
 
   <section aria-labelledby="assessment-heading">
     <h2 id="assessment-heading">Run the assessment</h2>
@@ -26,32 +26,34 @@ const description = 'Free non-compete enforceability assessment. Check whether y
 
   <section>
     <h2>How non-compete enforceability works</h2>
-    <p>US non-compete law is primarily a matter of state law, with significant variation. Courts generally apply a "reasonableness" test that considers four factors:</p>
+    <p>US non-compete law is primarily a matter of state law, with significant variation. Courts in most states apply a multi-factor "reasonableness" test to determine whether a non-compete is enforceable. The four core factors are:</p>
     <ul>
-      <li><strong>Legitimate business interest.</strong> Is the employer protecting something legitimate — trade secrets, customer relationships, specialized training they provided? Or are they just trying to prevent competition?</li>
-      <li><strong>Geographic scope.</strong> Is the area reasonable relative to where the employer actually does business?</li>
-      <li><strong>Time duration.</strong> Is the duration reasonable? 6&ndash;12 months is more defensible; 5 years is often struck down.</li>
-      <li><strong>Hardship on the employee.</strong> Does the non-compete unreasonably prevent the employee from earning a living?</li>
+      <li><strong>Legitimate business interest.</strong> Is the employer protecting something courts recognize as legitimate — trade secrets, specific customer relationships, or specialized training they paid for — or simply trying to prevent competition? Generic "competitive advantage" claims don't qualify.</li>
+      <li><strong>Geographic scope.</strong> Is the geographic restriction reasonable relative to where the employer actually does business? A regional employer claiming nationwide restriction faces high scrutiny; a national employer has stronger basis for broader geographic scope.</li>
+      <li><strong>Time duration.</strong> Is the restriction period proportional to the harm being prevented? Six to twelve months is widely considered reasonable across most states. Five years is frequently struck down or reformed.</li>
+      <li><strong>Hardship on the employee.</strong> Does the non-compete effectively prevent the employee from earning a living in their profession, requiring a career change or relocation? Courts increasingly weigh this factor, particularly for non-executive employees.</li>
     </ul>
-    <p>See our <a href="/methodology">methodology</a> for the legal framework and how each factor is weighed.</p>
+    <p>These factors are applied under each state's specific legal framework, which can dramatically change the analysis. The same clause might be fully enforced in Florida, voided outright in California, and reformed (shortened or narrowed) in Texas. See our <a href="/methodology">methodology page</a> for the full legal framework and how each factor is weighed, including state law overlays and the current federal regulatory picture.</p>
   </section>
 
   <section>
     <h2>State law matters enormously</h2>
-    <p>Some states are friendlier to non-competes than others. Key examples:</p>
+    <p>The most important variable in any non-compete analysis is where you worked. Key distinctions in the current state law landscape:</p>
     <ul>
-      <li><strong>California:</strong> Non-competes against employees are largely void as a matter of law (Cal. Bus. &amp; Prof. Code &sect; 16600). With narrow exceptions for selling a business.</li>
-      <li><strong>North Dakota and Oklahoma:</strong> Similar to California — non-competes against employees are generally unenforceable.</li>
-      <li><strong>Texas:</strong> Enforceable but with strict requirements; reformation is allowed (courts can rewrite overbroad clauses).</li>
-      <li><strong>Florida:</strong> Generally enforceable with reasonableness review.</li>
+      <li><strong>California, North Dakota, Oklahoma, Minnesota (post-2023):</strong> Broadly void non-competes against employees by statute. The reasonableness test doesn't apply — the clause fails at the threshold. Trade secret claims remain viable separately.</li>
+      <li><strong>Illinois, Maryland, Virginia, Washington:</strong> Non-competes void for workers below specific income thresholds. Higher-income workers face the standard reasonableness analysis.</li>
+      <li><strong>Massachusetts:</strong> Requires continued pay during the restriction period ("garden leave") for enforcement. Employees terminated without cause generally cannot be held to non-competes.</li>
+      <li><strong>Texas:</strong> Enforceable but courts are required to reform (rewrite) overbroad clauses rather than void them entirely — "blue penciling." A partially overbroad clause survives in reformed form.</li>
+      <li><strong>Florida:</strong> Employer-friendly; courts cannot consider employee hardship or public interest in injunction decisions; strong presumptions in favor of enforcement.</li>
+      <li><strong>New York:</strong> Requires legitimate business interest; courts are relatively skeptical and require the restriction to be no broader than necessary.</li>
     </ul>
-    <p>See <a href="/reference">Reference</a> for the full state-by-state breakdown and <a href="/guides/state-noncompete-laws">State non-compete laws</a> for narrative coverage.</p>
+    <p>See the <a href="/reference">state-by-state reference</a> for quick-lookup details and <a href="/guides/state-noncompete-laws">state non-compete laws</a> for narrative coverage of each framework.</p>
   </section>
 
   <section>
     <h2>The federal picture</h2>
-    <p>The FTC has taken steps to ban most non-competes federally, but litigation has clouded the outcome. As of mid-2026, the FTC rule's status varies by jurisdiction. Some federal courts have blocked it; others have not. State law continues to be the primary battleground until the federal picture clears.</p>
-    <p>For current state of federal regulation, see <a href="/learn">Learn</a>.</p>
+    <p>The FTC issued a final rule in 2024 purporting to ban most non-competes nationwide. The rule faced immediate legal challenge and as of mid-2026 its enforceability varies by jurisdiction — some federal courts have blocked it; others have not. State law continues to be the primary and more reliable control. The FTC's actions have accelerated state-level legislative reform, creating a more favorable environment for employees across many states regardless of the federal rule's ultimate fate.</p>
+    <p>Do not rely on the FTC rule as your primary protection without checking its current status in your specific federal district. For the current regulatory landscape and its practical implications, see <a href="/learn">Learn</a>.</p>
   </section>
 
   <section>
