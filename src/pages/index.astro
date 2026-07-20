@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import LeadCapture from '../components/LeadCapture.astro';
 const title = 'Non-Compete Agreement Checker — Is Yours Enforceable? | noncompetecheck.com';
 const description = 'Free non-compete enforceability assessment. Check whether your non-compete agreement is likely enforceable under federal FTC rules and your state\'s specific non-compete laws.';
 ---
@@ -21,7 +22,10 @@ const description = 'Free non-compete enforceability assessment. Check whether y
         <label>Did you receive consideration (signing bonus, raise) for signing? <input type="text" placeholder="No" /></label>
         <button type="button">Assess (interactive version loads with JS)</button>
       </form>
-    </div>
+
+
+  <LeadCapture caseType="non_compete" caseTypeLabel="Non-Compete Review" />
+</div>
   </section>
 
   <section>
